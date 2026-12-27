@@ -82,3 +82,11 @@ app/src/main/java/com/example/macrocount/
 ## 📄 Licencia
 
 Este proyecto está bajo la licencia MIT. Siéntete libre de usarlo, modificarlo y adaptarlo a tus necesidades.
+
+---
+
+## 👩‍💻 Autoría
+
+Desarrollado por:
+
+    Michele (@mmich-exe)
