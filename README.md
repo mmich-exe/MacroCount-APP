@@ -79,19 +79,6 @@ app/src/main/java/com/example/macrocount/
 
 ---
 
-## 📦 Generar APK
-
-Para compilar una APK de depuración (Debug) directamente desde la terminal con Gradle:
-
-```bash
-./gradlew app:assembleDebug
-```
-
-La APK generada estará disponible en:
-`app/build/outputs/apk/debug/app-debug.apk`
-
----
-
 ## 📄 Licencia
 
 Este proyecto está bajo la licencia MIT. Siéntete libre de usarlo, modificarlo y adaptarlo a tus necesidades.
